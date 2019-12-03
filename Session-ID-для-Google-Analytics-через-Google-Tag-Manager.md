@@ -1,6 +1,6 @@
-# Передача Client ID в Google Analytics в качестве пользовательского параметра
+## Передача Client ID в Google Analytics в качестве пользовательского параметра
 
-## Создание пользовательских параметров в GA
+### Создание пользовательских параметров в GA
 
 Заходим в раздел “Администратор” в GA
 ![](http://roomcontent.ru/img/session-id-img-01.png)
@@ -12,7 +12,7 @@
 ![](http://roomcontent.ru/img/session-id-img-03.png)
 
 
-## Настройка Google Tag Manager
+### Настройка Google Tag Manager
 
 В первую очередь нам необходимо создать переменную «Session ID» типа «Собственный код JavaScript», которая должна содержать код из репозитория.
 
